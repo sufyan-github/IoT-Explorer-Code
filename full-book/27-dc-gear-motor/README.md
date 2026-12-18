@@ -4,9 +4,9 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`Ch27_Tachometer`](Ch27_Tachometer/Ch27_Tachometer.ino) | Serial থেকে গতি দাও, RPM দেখো | ৫২৪ | — |
-| [`Ch27_SpeedCurve`](Ch27_SpeedCurve/Ch27_SpeedCurve.ino) | প্রতিটি ডিউটিতে RPM মেপে কমা-আলাদা সারণি | ৫২৬ | — |
-| [`Ch27_Revolutions`](Ch27_Revolutions/Ch27_Revolutions.ino) | চাওয়া পাক পর্যন্ত ঘুরে ব্রেক | ৫২৯ | — |
+| [`Ch27_Tachometer`](Ch27_Tachometer/Ch27_Tachometer.ino) | Serial থেকে গতি দাও, RPM দেখো | ৫২৫ | — |
+| [`Ch27_SpeedCurve`](Ch27_SpeedCurve/Ch27_SpeedCurve.ino) | প্রতিটি ডিউটিতে RPM মেপে কমা-আলাদা সারণি | ৫২৭ | — |
+| [`Ch27_Revolutions`](Ch27_Revolutions/Ch27_Revolutions.ino) | চাওয়া পাক পর্যন্ত ঘুরে ব্রেক | ৫৩০ | — |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

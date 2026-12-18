@@ -4,9 +4,9 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`Ch29_CurrentMeter`](Ch29_CurrentMeter/Ch29_CurrentMeter.ino) | রোধ বদলাও, প্রবাহ দেখো | ৫৬৪ | — |
-| [`Ch29_InterruptCounter`](Ch29_InterruptCounter/Ch29_InterruptCounter.ino) | কাঁচা পতন বনাম আসল চাপ | ৫৬৯ | — |
-| [`Ch29_ButtonGestures`](Ch29_ButtonGestures/Ch29_ButtonGestures.ino) | ক্লিকে পরের মোড, ডাবলে আগের, লং-প্রেসে বন্ধ | ৫৭২ | — |
+| [`Ch29_CurrentMeter`](Ch29_CurrentMeter/Ch29_CurrentMeter.ino) | রোধ বদলাও, প্রবাহ দেখো | ৫৬৬ | — |
+| [`Ch29_InterruptCounter`](Ch29_InterruptCounter/Ch29_InterruptCounter.ino) | কাঁচা পতন বনাম আসল চাপ | ৫৭১ | — |
+| [`Ch29_ButtonGestures`](Ch29_ButtonGestures/Ch29_ButtonGestures.ino) | ক্লিকে পরের মোড, ডাবলে আগের, লং-প্রেসে বন্ধ | ৫৭৪ | — |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

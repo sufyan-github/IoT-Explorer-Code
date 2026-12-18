@@ -4,9 +4,9 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`Ch30_FilterLab`](Ch30_FilterLab/Ch30_FilterLab.ino) | কাঁচা, গড়, মধ্যমা আর EMA পাশাপাশি | ৫৮৭ | — |
-| [`Ch30_SaveCalibration`](Ch30_SaveCalibration/Ch30_SaveCalibration.ino) | বোতাম চেপে ক্যালিব্রেট, Preferences-এ সংরক্ষণ | ৫৯০ | — |
-| [`Ch30_GammaFade`](Ch30_GammaFade/Ch30_GammaFade.ino) | সোজা বনাম গামা, আর Serial থেকে কম্পাঙ্ক বদল | ৫৯৬ | — |
+| [`Ch30_FilterLab`](Ch30_FilterLab/Ch30_FilterLab.ino) | কাঁচা, গড়, মধ্যমা আর EMA পাশাপাশি | ৫৮৯ | — |
+| [`Ch30_SaveCalibration`](Ch30_SaveCalibration/Ch30_SaveCalibration.ino) | বোতাম চেপে ক্যালিব্রেট, Preferences-এ সংরক্ষণ | ৫৯২ | — |
+| [`Ch30_GammaFade`](Ch30_GammaFade/Ch30_GammaFade.ino) | সোজা বনাম গামা, আর Serial থেকে কম্পাঙ্ক বদল | ৫৯৮ | — |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

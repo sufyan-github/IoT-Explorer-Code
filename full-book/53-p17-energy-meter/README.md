@@ -4,8 +4,8 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`P17_PowerCheck`](P17_PowerCheck/P17_PowerCheck.ino) | I2C-তে খোঁজা, কনফিগ পড়া, শান্ট আর বাস থেকে V, mA, mW | ১১১৯ | — |
-| [`P17_EnergyMeter`](P17_EnergyMeter/P17_EnergyMeter.ino) | মূল ট্যাব: সেটিং, অবস্থা, প্রধান লুপ (ট্যাব: display, guard, meter, oled_art, web) | ১১২৫–১১৩১ | ১, ২, ৩ |
+| [`P17_PowerCheck`](P17_PowerCheck/P17_PowerCheck.ino) | I2C-তে খোঁজা, কনফিগ পড়া, শান্ট আর বাস থেকে V, mA, mW | ১১২১ | — |
+| [`P17_EnergyMeter`](P17_EnergyMeter/P17_EnergyMeter.ino) | মূল ট্যাব: সেটিং, অবস্থা, প্রধান লুপ (ট্যাব: display, guard, meter, oled_art, web) | ১১২৭–১১৩৩ | ১, ২, ৩ |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

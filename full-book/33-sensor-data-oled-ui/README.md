@@ -4,9 +4,9 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`Ch33_DataLogger`](Ch33_DataLogger/Ch33_DataLogger.ino) | সময়সূচি, যাচাই, তিন ফরম্যাট আর Serial-এর আদেশ | ৬৫৭ | ৪, ৫ |
-| [`Ch33_OledPages`](Ch33_OledPages/Ch33_OledPages.ino) | আইকন, বাংলা শিরোনাম, বড় সংখ্যা, পাতা বদল আর ম্লান হওয়া (ট্যাব: oled_art) | ৬৬৬ | ১, ২, ৩, ৪, ৫ |
-| [`Ch33_OledMenu`](Ch33_OledMenu/Ch33_OledMenu.ino) | HOME, MENU, EDIT: এক বোতামের মেনু আর Preferences (ট্যাব: oled_art) | ৬৭০ | ১, ২, ৩, ৪, ৫ |
+| [`Ch33_DataLogger`](Ch33_DataLogger/Ch33_DataLogger.ino) | সময়সূচি, যাচাই, তিন ফরম্যাট আর Serial-এর আদেশ | ৬৫৮ | ৪, ৫ |
+| [`Ch33_OledPages`](Ch33_OledPages/Ch33_OledPages.ino) | আইকন, বাংলা শিরোনাম, বড় সংখ্যা, পাতা বদল আর ম্লান হওয়া (ট্যাব: oled_art) | ৬৬৭ | ১, ২, ৩, ৪, ৫ |
+| [`Ch33_OledMenu`](Ch33_OledMenu/Ch33_OledMenu.ino) | HOME, MENU, EDIT: এক বোতামের মেনু আর Preferences (ট্যাব: oled_art) | ৬৭১ | ১, ২, ৩, ৪, ৫ |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

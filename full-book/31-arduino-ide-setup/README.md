@@ -4,9 +4,9 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`Ch31_FirstBlink`](Ch31_FirstBlink/Ch31_FirstBlink.ino) | প্রথম আপলোড | ৬১২ | — |
-| [`Ch31_SetupCheck`](Ch31_SetupCheck/Ch31_SetupCheck.ino) | কোন core, কোন চিপ, কখন কম্পাইল | ৬১৫ | — |
-| [`Ch31_LibraryCheck`](Ch31_LibraryCheck/Ch31_LibraryCheck.ino) | কম্পাইল হলেই প্রমাণ যে সব লাইব্রেরি আছে | ৬১৬ | ১, ২, ৩, ৪, ৫, ৬ |
+| [`Ch31_FirstBlink`](Ch31_FirstBlink/Ch31_FirstBlink.ino) | প্রথম আপলোড | ৬১৪ | — |
+| [`Ch31_SetupCheck`](Ch31_SetupCheck/Ch31_SetupCheck.ino) | কোন core, কোন চিপ, কখন কম্পাইল | ৬১৭ | — |
+| [`Ch31_LibraryCheck`](Ch31_LibraryCheck/Ch31_LibraryCheck.ino) | কম্পাইল হলেই প্রমাণ যে সব লাইব্রেরি আছে | ৬১৮ | ১, ২, ৩, ৪, ৫, ৬ |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

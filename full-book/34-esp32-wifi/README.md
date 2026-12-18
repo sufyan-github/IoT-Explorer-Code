@@ -4,9 +4,9 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`Ch34_WiFiConnect`](Ch34_WiFiConnect/Ch34_WiFiConnect.ino) | সময়সীমা, অবস্থা, ঘটনা আর নিজে থেকে আবার যুক্ত হওয়া | ৬৮৩ | — |
-| [`Ch34_InternetClock`](Ch34_InternetClock/Ch34_InternetClock.ino) | NTP থেকে বাংলাদেশের সময়, আর তারিখ-সময়সহ CSV | ৬৮৮ | ৪, ৫ |
-| [`Ch34_WebDashboard`](Ch34_WebDashboard/Ch34_WebDashboard.ino) | সেন্সরের মানসহ ওয়েবপাতা, LED চালু-বন্ধ, স্টেশন বা অ্যাক্সেস পয়েন্ট | ৬৯১ | ৪, ৫ |
+| [`Ch34_WiFiConnect`](Ch34_WiFiConnect/Ch34_WiFiConnect.ino) | সময়সীমা, অবস্থা, ঘটনা আর নিজে থেকে আবার যুক্ত হওয়া | ৬৮৫ | — |
+| [`Ch34_InternetClock`](Ch34_InternetClock/Ch34_InternetClock.ino) | NTP থেকে বাংলাদেশের সময়, আর তারিখ-সময়সহ CSV | ৬৯০ | ৪, ৫ |
+| [`Ch34_WebDashboard`](Ch34_WebDashboard/Ch34_WebDashboard.ino) | সেন্সরের মানসহ ওয়েবপাতা, LED চালু-বন্ধ, স্টেশন বা অ্যাক্সেস পয়েন্ট | ৬৯৩ | ৪, ৫ |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

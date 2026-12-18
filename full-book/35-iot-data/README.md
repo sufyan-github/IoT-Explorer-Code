@@ -4,8 +4,8 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`Ch35_JsonApi`](Ch35_JsonApi/Ch35_JsonApi.ino) | /api/data থেকে JSON, /api/led-এ POST, আর fetch() দিয়ে নিজে-হালনাগাদ পাতা | ৭০৫ | ৪, ৫ |
-| [`Ch35_CloudTwoWay`](Ch35_CloudTwoWay/Ch35_CloudTwoWay.ino) | ThingSpeak-এ HTTPS দিয়ে মাপ পাঠানো আর আদেশ আনা | ৭১০ | ৪, ৫ |
+| [`Ch35_JsonApi`](Ch35_JsonApi/Ch35_JsonApi.ino) | /api/data থেকে JSON, /api/led-এ POST, আর fetch() দিয়ে নিজে-হালনাগাদ পাতা | ৭০৭ | ৪, ৫ |
+| [`Ch35_CloudTwoWay`](Ch35_CloudTwoWay/Ch35_CloudTwoWay.ino) | ThingSpeak-এ HTTPS দিয়ে মাপ পাঠানো আর আদেশ আনা | ৭১২ | ৪, ৫ |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

@@ -4,8 +4,8 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`P01_PartsCheck`](P01_PartsCheck/P01_PartsCheck.ino) | সব অংশ সাড়া দেয় কি না | ৭২৫ | ১, ২, ৩, ৪, ৫ |
-| [`P01_WeatherStation`](P01_WeatherStation/P01_WeatherStation.ino) | মূল ট্যাব: সেটিং, পিন, সময়সূচি (ট্যাব: display, network, oled_art, sensors) | ৭২৭–৭৩২ | ১, ২, ৩, ৪, ৫ |
+| [`P01_PartsCheck`](P01_PartsCheck/P01_PartsCheck.ino) | সব অংশ সাড়া দেয় কি না | ৭২৭ | ১, ২, ৩, ৪, ৫ |
+| [`P01_WeatherStation`](P01_WeatherStation/P01_WeatherStation.ino) | মূল ট্যাব: সেটিং, পিন, সময়সূচি (ট্যাব: display, network, oled_art, sensors) | ৭২৯–৭৩৪ | ১, ২, ৩, ৪, ৫ |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

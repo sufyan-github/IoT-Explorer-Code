@@ -4,8 +4,8 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`P02_SoilCalibrate`](P02_SoilCalibrate/P02_SoilCalibrate.ino) | বোতাম চেপে শুকনো আর ভেজা মান রাখা (ট্যাব: oled_art) | ৭৫০ | ১, ২, ৩ |
-| [`P02_PlantMonitor`](P02_PlantMonitor/P02_PlantMonitor.ino) | মূল ট্যাব: সেটিং, গাছের তালিকা, সময়সূচি (ট্যাব: display, oled_art, sensors, status) | ৭৫৪–৭৬০ | ১, ২, ৩, ৪, ৫ |
+| [`P02_SoilCalibrate`](P02_SoilCalibrate/P02_SoilCalibrate.ino) | বোতাম চেপে শুকনো আর ভেজা মান রাখা (ট্যাব: oled_art) | ৭৫২ | ১, ২, ৩ |
+| [`P02_PlantMonitor`](P02_PlantMonitor/P02_PlantMonitor.ino) | মূল ট্যাব: সেটিং, গাছের তালিকা, সময়সূচি (ট্যাব: display, oled_art, sensors, status) | ৭৫৬–৭৬২ | ১, ২, ৩, ৪, ৫ |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

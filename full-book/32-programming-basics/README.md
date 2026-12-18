@@ -4,10 +4,10 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`Ch32_DataTypes`](Ch32_DataTypes/Ch32_DataTypes.ino) | টাইপের আকার আর তিন ফাঁদ নিজের চোখে | ৬৩০ | — |
-| [`Ch32_LightLevels`](Ch32_LightLevels/Ch32_LightLevels.ino) | if, else if, else, switch আর && | ৬৩৪ | — |
-| [`Ch32_LoopsArrays`](Ch32_LoopsArrays/Ch32_LoopsArrays.ino) | for, লুপের ভেতরে লুপ, while আর অ্যারে | ৬৩৮ | — |
-| [`Ch32_Multitask`](Ch32_Multitask/Ch32_Multitask.ino) | নিজের তিনটি ফাংশন আর millis() দিয়ে একসঙ্গে তিন কাজ | ৬৪৩ | — |
+| [`Ch32_DataTypes`](Ch32_DataTypes/Ch32_DataTypes.ino) | টাইপের আকার আর তিন ফাঁদ নিজের চোখে | ৬৩২ | — |
+| [`Ch32_LightLevels`](Ch32_LightLevels/Ch32_LightLevels.ino) | if, else if, else, switch আর && | ৬৩৬ | — |
+| [`Ch32_LoopsArrays`](Ch32_LoopsArrays/Ch32_LoopsArrays.ino) | for, লুপের ভেতরে লুপ, while আর অ্যারে | ৬৪০ | — |
+| [`Ch32_Multitask`](Ch32_Multitask/Ch32_Multitask.ino) | নিজের তিনটি ফাংশন আর millis() দিয়ে একসঙ্গে তিন কাজ | ৬৪৫ | — |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

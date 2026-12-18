@@ -4,9 +4,9 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`Ch28_PinCheck`](Ch28_PinCheck/Ch28_PinCheck.ino) | প্রতিটি LED এক সেকেন্ড, বোতামের চাপও ধরা | ৫৪৪ | — |
-| [`Ch28_ProbeMeter`](Ch28_ProbeMeter/Ch28_ProbeMeter.ino) | প্রোব যেখানে ছোঁয়াবে, তার ভোল্টেজ | ৫৪৭ | — |
-| [`Ch28_FindTheBugs`](Ch28_FindTheBugs/Ch28_FindTheBugs.ino) | তিনটি ভুল লুকানো আছে | ৫৪৯ | — |
+| [`Ch28_PinCheck`](Ch28_PinCheck/Ch28_PinCheck.ino) | প্রতিটি LED এক সেকেন্ড, বোতামের চাপও ধরা | ৫৪৬ | — |
+| [`Ch28_ProbeMeter`](Ch28_ProbeMeter/Ch28_ProbeMeter.ino) | প্রোব যেখানে ছোঁয়াবে, তার ভোল্টেজ | ৫৪৯ | — |
+| [`Ch28_FindTheBugs`](Ch28_FindTheBugs/Ch28_FindTheBugs.ino) | তিনটি ভুল লুকানো আছে | ৫৫১ | — |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 

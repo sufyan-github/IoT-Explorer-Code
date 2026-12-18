@@ -4,8 +4,8 @@
 
 | প্রোগ্রাম | কী করে | বইয়ের পাতা | লাইব্রেরি (মূল পাতার তালিকার নম্বর) |
 |---|---|---|---|
-| [`P18_PumpFlow`](P18_PumpFlow/P18_PumpFlow.ino) | পাম্পের প্রবাহ মাপা, মাটির শুকনো ও ভেজা মান চেনানো, সব স্থায়ী খাতায় | ১১৪৯ | — |
-| [`P18_WeatherIrrigation`](P18_WeatherIrrigation/P18_WeatherIrrigation.ino) | মূল ট্যাব: সেটিং, পিন, অবস্থা, প্রধান লুপ (ট্যাব: clock, decide, display, oled_art, sense, weather) | ১১৫৫–১১৬৩ | ১, ২, ৩, ৪, ৫ |
+| [`P18_PumpFlow`](P18_PumpFlow/P18_PumpFlow.ino) | পাম্পের প্রবাহ মাপা, মাটির শুকনো ও ভেজা মান চেনানো, সব স্থায়ী খাতায় | ১১৫১ | — |
+| [`P18_WeatherIrrigation`](P18_WeatherIrrigation/P18_WeatherIrrigation.ino) | মূল ট্যাব: সেটিং, পিন, অবস্থা, প্রধান লুপ (ট্যাব: clock, decide, display, oled_art, sense, weather) | ১১৫৭–১১৬৫ | ১, ২, ৩, ৪, ৫ |
 
 বইয়ের কোড আর এখানকার কোড হুবহু এক। বইয়ে প্রতিটি কোডের ঘরের নিচে ডান কোণে এই ফোল্ডারের নাম লেখা, আর অধ্যায়ের QR কোড এই পাতাটি খোলে।
 
